@@ -17,10 +17,10 @@
     "test": "npm run lint && node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=lcov.info"
   },
   "dependencies": {
-    "compression": "^1.8.1",
+    "compression": "^1.8.2",
     "cordova-common": "^6.0.0",
-    "express": "^5.2.1",
-    "open": "^11.0.0",
+    "express": "^5.3.0",
+    "open": "^11.0.4",
     "string-dedent": "^3.0.2"
   },
   "devDependencies": {
