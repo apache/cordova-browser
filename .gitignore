@@ -36,3 +36,7 @@ lcov.info
 
 # Other
 templates/www/cordova.js
+
+# ASF release workspace
+.asf-release/
+!.asf-release/.gitkeep

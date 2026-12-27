@@ -29,8 +29,8 @@ logs
 *.log
 npm-debug.log*
 
-# Output of 'npm pack'
-*.tgz
-
 # others
 cordova-js-src
+
+# ASF release workspace
+.asf-release/
