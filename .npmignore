@@ -18,19 +18,21 @@
 # Config related files
 .*
 
-# Testing, code coverage, and linting
-coverage
-spec
+# Development Files & Folders
+coverage/
+test/
+lcov.info
 eslint.config.js
 licence_checker.yml
+DEVELOPMENT.md
 
 # Logging
 logs
 *.log
 npm-debug.log*
 
-# Output of 'npm pack'
-*.tgz
-
 # others
 cordova-js-src
+
+# ASF release workspace
+.asf-release/
