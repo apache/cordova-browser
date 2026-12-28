@@ -19,7 +19,7 @@
 -->
 <widget xmlns="http://www.w3.org/ns/widgets"
     xmlns:cdv="http://cordova.apache.org/ns/1.0"
-    id="org.apache.cordova.hellocordova"
+    id="org.apache.cordova.fakeBrowserPlatformProject"
     version="1.0.0">
     <name>Hello Cordova</name>
     <description>
